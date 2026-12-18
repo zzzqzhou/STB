@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+pretrained/
+reward_ckpts/
+logs/
+wandb/
+eval_results/
